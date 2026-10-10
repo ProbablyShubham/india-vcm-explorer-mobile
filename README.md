@@ -1,1 +1,0 @@
-# india-vcm-explorer-mobile
