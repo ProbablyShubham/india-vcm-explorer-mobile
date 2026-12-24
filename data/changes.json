@@ -1,7 +1,855 @@
 {
   "current_month": "2026-12",
   "previous_month": "2026-10",
-  "added": [],
-  "removed": [],
-  "changed": []
+  "added": [
+    {
+      "project_id": "ISOprj_1KMMPMZJV1S0H2YW",
+      "project_name": "Chara Mattampally",
+      "registry": "ISO",
+      "status": null,
+      "issued": 0.0,
+      "state": null
+    },
+    {
+      "project_id": "ISOprj_1KT1H7QB71S0NVJV",
+      "project_name": "Climate smart rice farming in India",
+      "registry": "ISO",
+      "status": null,
+      "issued": 97806.67,
+      "state": null
+    },
+    {
+      "project_id": "ISOprj_1KY9E14C61S01ZXD",
+      "project_name": "Industrial Bhuj Facility - 1",
+      "registry": "ISO",
+      "status": null,
+      "issued": 0.0,
+      "state": null
+    },
+    {
+      "project_id": "VCS6145",
+      "project_name": "UPL's Low Methane Rice Program in India",
+      "registry": "VCS",
+      "status": "Under validation (Public comment period closed)",
+      "issued": 0.0,
+      "state": "Maharashtra"
+    },
+    {
+      "project_id": "VCS6146",
+      "project_name": "ProClimate Agriculture and Agroforestry Project - Karnataka",
+      "registry": "VCS",
+      "status": "Pipeline listing (under development) approved",
+      "issued": 0.0,
+      "state": "Karnataka"
+    },
+    {
+      "project_id": "VCS6159",
+      "project_name": "Solarcraft Power India 14 Private Limited",
+      "registry": "VCS",
+      "status": "Under validation (Public comment period closed)",
+      "issued": 0.0,
+      "state": "Gujarat"
+    },
+    {
+      "project_id": "VCS6169",
+      "project_name": "Beetle Regen: Scaling Low-Emission Regenerative Agriculture through Improved Agricultural Land Management",
+      "registry": "VCS",
+      "status": "Pipeline listing (under development) approved",
+      "issued": 0.0,
+      "state": "Maharashtra"
+    },
+    {
+      "project_id": "VCS6197",
+      "project_name": "Smallholder Farmer Livelihoods with Agroforestry",
+      "registry": "VCS",
+      "status": "Pipeline listing (under development) approved",
+      "issued": 0.0,
+      "state": null
+    },
+    {
+      "project_id": "VCS6198",
+      "project_name": "Agro Forestry Plantation for Carbon Removal Project in Maharashtra",
+      "registry": "VCS",
+      "status": "Pipeline listing (under development) approved",
+      "issued": 0.0,
+      "state": "Maharashtra"
+    },
+    {
+      "project_id": "VCS6203",
+      "project_name": "Emission Reductions through Marine Food Waste Recovery, Kerala, India",
+      "registry": "VCS",
+      "status": "Under validation (Public comment period closed)",
+      "issued": 0.0,
+      "state": "Kerala"
+    },
+    {
+      "project_id": "VCS6205",
+      "project_name": "Responsible Rice Program- Project Samruddhi",
+      "registry": "VCS",
+      "status": "Pipeline listing requested (under development)",
+      "issued": 0.0,
+      "state": "Maharashtra"
+    },
+    {
+      "project_id": "VCS6207",
+      "project_name": "Advancing Clean Household Energy in Meghalaya",
+      "registry": "VCS",
+      "status": "Under validation (Public comment period closed)",
+      "issued": 0.0,
+      "state": "Meghalaya"
+    },
+    {
+      "project_id": "VCS6208",
+      "project_name": "Hybrid Power Project by YN Power Dharashiv (MH) Private Limited",
+      "registry": "VCS",
+      "status": "Pipeline listing requested (under development)",
+      "issued": 0.0,
+      "state": "Maharashtra"
+    },
+    {
+      "project_id": "VCS6210",
+      "project_name": "SOLAR PV POWER PROJECT BY ACME IN RAJASTHAN",
+      "registry": "VCS",
+      "status": "Registration and verification approval requested",
+      "issued": 0.0,
+      "state": "Rajasthan"
+    },
+    {
+      "project_id": "VCS6213",
+      "project_name": "Solar power project by ACME in Pokhran, Rajasthan",
+      "registry": "VCS",
+      "status": "Registration and verification approval requested",
+      "issued": 0.0,
+      "state": "Rajasthan"
+    },
+    {
+      "project_id": "VCS6214",
+      "project_name": "Wind power project by Acme in Surendra Nagar, Gujarat",
+      "registry": "VCS",
+      "status": "Pipeline listing requested (under validation)",
+      "issued": 0.0,
+      "state": "Gujarat"
+    },
+    {
+      "project_id": "VCS6222",
+      "project_name": "Solar BESS project by ACME",
+      "registry": "VCS",
+      "status": "Pipeline listing requested (under development)",
+      "issued": 0.0,
+      "state": "Karnataka"
+    },
+    {
+      "project_id": "VCS6225",
+      "project_name": "400 MW solar project in Rajasthan by  ABC Renewable Energy (RJ-02)  Private Limited",
+      "registry": "VCS",
+      "status": "Under validation (Public comment period closed)",
+      "issued": 0.0,
+      "state": "Rajasthan"
+    },
+    {
+      "project_id": "VCS6253",
+      "project_name": "Project Vruksha: Community Agroforestry and Livelihood Program in India",
+      "registry": "VCS",
+      "status": "Pipeline listing (under development) approved",
+      "issued": 0.0,
+      "state": null
+    },
+    {
+      "project_id": "VCS6257",
+      "project_name": "Captive solar power project in India by Shree Cement",
+      "registry": "VCS",
+      "status": "Pipeline listing requested (under validation)",
+      "issued": 0.0,
+      "state": "Rajasthan"
+    },
+    {
+      "project_id": "VCS6264",
+      "project_name": "Wind power project by Juniper Green Kite Private Limited",
+      "registry": "VCS",
+      "status": "Under validation (Public comment period closed)",
+      "issued": 0.0,
+      "state": "Gujarat"
+    },
+    {
+      "project_id": "VCS6265",
+      "project_name": "Hybrid Project by Juniper Green Spark Ten Private Limited",
+      "registry": "VCS",
+      "status": "Under validation (Public comment period closed)",
+      "issued": 0.0,
+      "state": "Maharashtra"
+    },
+    {
+      "project_id": "VCS6280",
+      "project_name": "ASVATA Anant Van",
+      "registry": "VCS",
+      "status": "Pipeline listing (under development) approved",
+      "issued": 0.0,
+      "state": "Jharkhand"
+    },
+    {
+      "project_id": "VCS6289",
+      "project_name": "INTEGRATED NATURE-BASED  AGROFORESTRY FOR CLIMATE ACTION  AND RURAL PROSPERITY BY SHIVBHADRA  AGRO PVT. LTD. (SAPL)",
+      "registry": "VCS",
+      "status": "Pipeline listing (under development) approved",
+      "issued": 0.0,
+      "state": "Gujarat"
+    },
+    {
+      "project_id": "VCS6291",
+      "project_name": "Solar Power Project in Hingoli Maharashtra",
+      "registry": "VCS",
+      "status": "Pipeline listing requested (under validation)",
+      "issued": 0.0,
+      "state": "Maharashtra"
+    },
+    {
+      "project_id": "VCS6293",
+      "project_name": "Solar Power Project in Solapur Maharashtra",
+      "registry": "VCS",
+      "status": "Under validation (Public comment period open)",
+      "issued": 0.0,
+      "state": "Maharashtra"
+    },
+    {
+      "project_id": "VCS6296",
+      "project_name": "90 MW Wind Project by Juniper Green kite Private Limited",
+      "registry": "VCS",
+      "status": "Under validation (Public comment period open)",
+      "issued": 0.0,
+      "state": "Gujarat"
+    },
+    {
+      "project_id": "VCS6321",
+      "project_name": "Carbon Kisan Connect",
+      "registry": "VCS",
+      "status": "Pipeline listing (under development) approved",
+      "issued": 0.0,
+      "state": "Uttar Pradesh"
+    },
+    {
+      "project_id": "VCS6328",
+      "project_name": "Community-Based Agroforestry and Carbon Sequestration Project in Maharashtra",
+      "registry": "VCS",
+      "status": "Pipeline listing requested (under development)",
+      "issued": 0.0,
+      "state": "Maharashtra"
+    }
+  ],
+  "removed": [
+    {
+      "project_id": "VCS5719",
+      "project_name": "Regenerative Agroforestry for Climate Resilience and Sustainable Livelihoods in India",
+      "registry": "VCS",
+      "status": null,
+      "issued": 0.0,
+      "state": null
+    },
+    {
+      "project_id": "VCS5830",
+      "project_name": "Kasturi Electricals and Engineering",
+      "registry": "VCS",
+      "status": null,
+      "issued": 0.0,
+      "state": null
+    },
+    {
+      "project_id": "VCS5964",
+      "project_name": "Afforestation and Reforestation Project for Climate Change Mitigation",
+      "registry": "VCS",
+      "status": null,
+      "issued": 0.0,
+      "state": null
+    },
+    {
+      "project_id": "VCS6017",
+      "project_name": "EV Project by Astranova Mobility",
+      "registry": "VCS",
+      "status": null,
+      "issued": 0.0,
+      "state": null
+    }
+  ],
+  "changed": [
+    {
+      "project_id": "GS1015",
+      "project_name": "Ramanagara Biogas Project version 02; 10th November 2010",
+      "field": "issued",
+      "from": 330721.0,
+      "to": 379050.0
+    },
+    {
+      "project_id": "GS3407",
+      "project_name": "Solar Water Heater Program in India - CPA-1",
+      "field": "issued",
+      "from": 180387.0,
+      "to": 198630.0
+    },
+    {
+      "project_id": "GS4613",
+      "project_name": "Solar Water Heater Program in India-CPA-2",
+      "field": "issued",
+      "from": 124303.0,
+      "to": 143476.0
+    },
+    {
+      "project_id": "GS4614",
+      "project_name": "Solar Water Heater Program In India-CPA-3",
+      "field": "issued",
+      "from": 120801.0,
+      "to": 139842.0
+    },
+    {
+      "project_id": "GS4615",
+      "project_name": "Solar Water Heater Program in India CPA-4",
+      "field": "issued",
+      "from": 118105.0,
+      "to": 137337.0
+    },
+    {
+      "project_id": "GS4824",
+      "project_name": "5MW Solar PV Power Plant by AEPL",
+      "field": "issued",
+      "from": 81929.0,
+      "to": 93685.0
+    },
+    {
+      "project_id": "GS5519",
+      "project_name": "70 MW Bhadla Solar power plant by Fortum Finnsurya Energy Pvt Ltd (EKIESL-CDM-APRIL 16-01)",
+      "field": "issued",
+      "from": 1064320.0,
+      "to": 1218116.0
+    },
+    {
+      "project_id": "GS6139",
+      "project_name": "Solar Water Heater Program in India CPA-5",
+      "field": "issued",
+      "from": 74560.0,
+      "to": 98995.0
+    },
+    {
+      "project_id": "GS6275",
+      "project_name": "Domestic Biogas Project for rural households in India",
+      "field": "issued",
+      "from": 221810.0,
+      "to": 298653.0
+    },
+    {
+      "project_id": "GS6356",
+      "project_name": "Solar Water Heater Program in India-CPA-6",
+      "field": "issued",
+      "from": 100825.0,
+      "to": 128178.0
+    },
+    {
+      "project_id": "GS7534",
+      "project_name": "250 MW Solar Power Plant in Pavagada Solar Park in Karnataka",
+      "field": "issued",
+      "from": 1614600.0,
+      "to": 2156383.0
+    },
+    {
+      "project_id": "GS7572",
+      "project_name": "120 MW Solar PV Plant by Juniper Green Sigma Private Ltd. in Gujarat",
+      "field": "issued",
+      "from": 1118926.0,
+      "to": 1328857.0
+    },
+    {
+      "project_id": "GS7602",
+      "project_name": "Solar Water Heater Program in India- \"CPA-7\"",
+      "field": "issued",
+      "from": 40896.0,
+      "to": 62533.0
+    },
+    {
+      "project_id": "GS7789",
+      "project_name": "Wind power project in Maharashtra by TVS Energy Limited",
+      "field": "issued",
+      "from": 186772.0,
+      "to": 199850.0
+    },
+    {
+      "project_id": "GS10710",
+      "project_name": "Promotion of clean cooking solutions in rural India by Infosys – VPA 1",
+      "field": "issued",
+      "from": 314103.0,
+      "to": 385891.0
+    },
+    {
+      "project_id": "GS11409",
+      "project_name": "Solar Water Heater Progam in India CPA-08",
+      "field": "issued",
+      "from": 16705.0,
+      "to": 27386.0
+    },
+    {
+      "project_id": "GS11855",
+      "project_name": "Improved Woodstove Project 2 in Udaipur",
+      "field": "issued",
+      "from": 106706.0,
+      "to": 139509.0
+    },
+    {
+      "project_id": "GS12133",
+      "project_name": "Energy Interventions for Rural Communities in India VPA – 5 ( Supported by CBM India)",
+      "field": "issued",
+      "from": 0.0,
+      "to": 13418.0
+    },
+    {
+      "project_id": "GS12448",
+      "project_name": "Improved Woodstove Project 3  in Udaipur",
+      "field": "issued",
+      "from": 23451.0,
+      "to": 43259.0
+    },
+    {
+      "project_id": "GS12495",
+      "project_name": "GS12494 VPA-1 Distribution of Improved Cookstove by Alphabet Greens",
+      "field": "issued",
+      "from": 13977.0,
+      "to": 178956.0
+    },
+    {
+      "project_id": "GS12794",
+      "project_name": "GS12793 Mitti Labs: Supporting Climate Smart Rice Farming In Telangana",
+      "field": "issued",
+      "from": 11484.0,
+      "to": 22918.0
+    },
+    {
+      "project_id": "VCS92",
+      "project_name": "300MW Hydropower project by JHPL",
+      "field": "status",
+      "from": "Verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS784",
+      "project_name": "1.6 MW Bundled Rice Husk Based Cogeneration Plant by M/s Milk food Limited (MFL) in Patiala (Punjab) & Moradabad (U.P) Districts",
+      "field": "status",
+      "from": "Verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS926",
+      "project_name": "Wind power project by Sargam Retails Pvt. Ltd. in Gujarat, India",
+      "field": "issued",
+      "from": 87644.0,
+      "to": 124423.0
+    },
+    {
+      "project_id": "VCS1479",
+      "project_name": "Wind Power Project of CLP Wind Farms (India) Private Limited at Jath",
+      "field": "status",
+      "from": "Crediting Period Renewal and Verification Approval Requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS1495",
+      "project_name": "Selco Clean Energy Products Grouped Project",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS1521",
+      "project_name": "Wind Based Power Generation by Mytrah Energy (India) Limited (EKIESL-VCS-January-16-01)",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS1669",
+      "project_name": "Bundled Wind Power Project by Giriraj Enterprises",
+      "field": "status",
+      "from": "Registered",
+      "to": "Crediting Period Renewal Requested"
+    },
+    {
+      "project_id": "VCS1679",
+      "project_name": "Bundled Wind Power Project in Madhya Pradesh, Gujarat and Kerala by D.J. Malpani",
+      "field": "status",
+      "from": "Registered",
+      "to": "Crediting Period Renewal Requested"
+    },
+    {
+      "project_id": "VCS1728",
+      "project_name": "Bundled Wind Power Project by Mytrah Group",
+      "field": "status",
+      "from": "Crediting Period Renewal and Verification Approval Requested",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS1770",
+      "project_name": "Bundled Solar Power Project by Vector Green Energy Private Limited",
+      "field": "issued",
+      "from": 1562924.0,
+      "to": 1729908.0
+    },
+    {
+      "project_id": "VCS1856",
+      "project_name": "Bundled Wind Power Project by Sembcorp Green Infra Limited in India",
+      "field": "status",
+      "from": "Verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS1857",
+      "project_name": "Grouped OFF-GRID Renewable Energy Project in India",
+      "field": "issued",
+      "from": 14714.0,
+      "to": 17548.0
+    },
+    {
+      "project_id": "VCS1890",
+      "project_name": "Grid Connected Solar Energy Project",
+      "field": "issued",
+      "from": 1784173.0,
+      "to": 2205611.0
+    },
+    {
+      "project_id": "VCS1904",
+      "project_name": "Wind Power Project in Tamil Nadu by Green Infra Renewable Energy Limited",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS2019",
+      "project_name": "100 MW grid connected Wind Power project in Jamnagar Gujarat, India",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS2058",
+      "project_name": "50MW Greenfield Solar Plant in UP by Jakson Group",
+      "field": "status",
+      "from": "Verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS2093",
+      "project_name": "Waste to Energy Projects by Mahindra Waste to Energy Solutions Limited",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS2533",
+      "project_name": "Improved Cookstove Programme by SDG13 in India",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS2941",
+      "project_name": "Global Cookstove Program (EKI Phase 03)",
+      "field": "status",
+      "from": "Verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS3030",
+      "project_name": "The Clean Energy Cooking Initiative",
+      "field": "status",
+      "from": "Verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS3030",
+      "project_name": "The Clean Energy Cooking Initiative",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS3555",
+      "project_name": "Agroforestry Plantations in the Country by Greenply",
+      "field": "issued",
+      "from": 0.0,
+      "to": 1000.0
+    },
+    {
+      "project_id": "VCS3572",
+      "project_name": "GROUPED AGROFORESTRY PROJECT IN VARIOUS STATES OF INDIA",
+      "field": "issued",
+      "from": 0.0,
+      "to": 13218.0
+    },
+    {
+      "project_id": "VCS3661",
+      "project_name": "Strengthening Rural Livelihood Through Carbon Finance: Agroforestry Practices In Moradabad Forest Circle Of Uttar Pradesh",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS3698",
+      "project_name": "Strengthening rural livelihood through carbon finance : Agroforestry practices in Meerut Forest circle of Uttar Pradesh",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS3770",
+      "project_name": "SMG - Cookstove Program 2",
+      "field": "status",
+      "from": "Verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS3889",
+      "project_name": "Household Biogas Project in Madhya Pradesh & Jharkhand",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS3892",
+      "project_name": "RESTORATION OF HOMESTEAD LAND OF POOR RURAL COMMUNITIES IN ASSAM & MEGHALAYA",
+      "field": "status",
+      "from": "Registered",
+      "to": "Withdrawn"
+    },
+    {
+      "project_id": "VCS3913",
+      "project_name": "Creation of Biodiverse Forests for Land Restoration and Community Development",
+      "field": "status",
+      "from": "Under validation (Public comment period closed)",
+      "to": "Registration and verification approval requested"
+    },
+    {
+      "project_id": "VCS4025",
+      "project_name": "Strengthening rural livelihoods of smallholder farmers in tribal districts of Odisha,India",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS4598",
+      "project_name": "Enhancing Livelihoods of Farmers in Gujarat through Agroforestry Plantations by SHBVM",
+      "field": "status",
+      "from": "Verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS4811",
+      "project_name": "Panna Afforestation and Reforestation Project",
+      "field": "status",
+      "from": "Registered",
+      "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS4984",
+      "project_name": "CLEAN BIO-ENERGY INITIATIVE IN  MADHYA PRADESH AND MAHARASHTRA",
+      "field": "issued",
+      "from": 0.0,
+      "to": 13308.0
+    },
+    {
+      "project_id": "VCS5010",
+      "project_name": "M/s. TATA COFFEE LIMITED (TCL) TREE PLANTATION CARBON PROJECT IN WESTERN GHATS",
+      "field": "status",
+      "from": "Under validation (Public comment period open)",
+      "to": "Registration and verification approval requested"
+    },
+    {
+      "project_id": "VCS5300",
+      "project_name": "TVS MOTOR COMPANY ELECTRIC VEHICLE PROJECT IN INDIA",
+      "field": "status",
+      "from": "Registration and verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS5482",
+      "project_name": "Organic Waste to BioCNG Project by Anand Mangal",
+      "field": "status",
+      "from": "Registration and verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS5612",
+      "project_name": "Biospark CBG Project",
+      "field": "status",
+      "from": "Registration and verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS5894",
+      "project_name": "Grouped BioCNG Projects for Clean Energy Transition in India",
+      "field": "status",
+      "from": "Registration and verification approval requested",
+      "to": "Registered"
+    },
+    {
+      "project_id": "VCS5917",
+      "project_name": "EverEnviro Waste to BioCNG Programme of Activities",
+      "field": "status",
+      "from": "Under validation (Public comment period closed)",
+      "to": "Registration requested"
+    },
+    {
+      "project_id": "VCS6028",
+      "project_name": "Wastewater-Based Biogas Recovery Project by Bindals Papers Mills",
+      "field": "status",
+      "from": "Pipeline listing requested (under development)",
+      "to": "Under validation (Public comment period open)"
+    },
+    {
+      "project_id": "VCS6032",
+      "project_name": "Solar PV Power Project by Juniper Green Ray Two Private Limited",
+      "field": "status",
+      "from": "Under validation (Public comment period closed)",
+      "to": "Registration and verification approval requested"
+    },
+    {
+      "project_id": "VCS6049",
+      "project_name": "CBG Production from Waste by Satish Sugars Limited",
+      "field": "status",
+      "from": "Pipeline listing requested (under validation)",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6063",
+      "project_name": "Participatory Mangrove Restoration for Climate Action in India by Infosys Limited",
+      "field": "status",
+      "from": "Under validation (Public comment period open)",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6066",
+      "project_name": "Resilient Futures: Advancing Carbon Reduction with Livelihood growth for Women & MSME's",
+      "field": "status",
+      "from": "Pipeline listing (under development) approved",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6071",
+      "project_name": "Solar Energy Project in Loona Kalan Rajasthan",
+      "field": "status",
+      "from": "Pipeline listing (under development) approved",
+      "to": "Under validation (Public comment period open)"
+    },
+    {
+      "project_id": "VCS6081",
+      "project_name": "Circle CBG India Pvt Ltd - Meerut CBG Project 1 (14.6 TPD)",
+      "field": "status",
+      "from": "Under validation (Public comment period closed)",
+      "to": "Registration and verification approval requested"
+    },
+    {
+      "project_id": "VCS6101",
+      "project_name": "LANDSCAPE RESTORATION THROUGH AFFORESTATION AND AGROFORESTRY FOR COMMUNITY BENEFITS BY MFI",
+      "field": "status",
+      "from": "Pipeline listing (under development) approved",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6106",
+      "project_name": "CBG PRODUCTION USING WASTEWATER BY SATISH SUGARS LIMITED",
+      "field": "status",
+      "from": "Under validation (Public comment period open)",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6107",
+      "project_name": "Wind power project by Juniper Green Beam Private Limited",
+      "field": "status",
+      "from": "Under validation (Public comment period closed)",
+      "to": "Registration and verification approval requested"
+    },
+    {
+      "project_id": "VCS6111",
+      "project_name": "NATURE-BASED SUSTAINABLE PLANTATION FOR RURAL LIVELIHOOD ENHANCEMENT AND CLIMATE ACTION BY MFI",
+      "field": "status",
+      "from": "Pipeline listing (under development) approved",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6115",
+      "project_name": "MEAL Electric Vehicle Project",
+      "field": "status",
+      "from": "Under validation (Public comment period closed)",
+      "to": "Registration requested"
+    },
+    {
+      "project_id": "VCS6117",
+      "project_name": "Biogas project by M/S Saatvik Agro Processors Private limited, Morena.",
+      "field": "status",
+      "from": "Pipeline listing requested (under validation)",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6132",
+      "project_name": "NATURE-BASED SOLUTIONS FOR RURAL LIVELIHOOD ENHANCEMENT AND CLIMATE RESILIENCE",
+      "field": "status",
+      "from": "Pipeline listing requested (under development)",
+      "to": "Pipeline listing (under development) approved"
+    },
+    {
+      "project_id": "VCS6134",
+      "project_name": "AGROFORESTRY PLANTATION FOR RURAL LIVELIHOOD ENHANCEMENT BY MFI",
+      "field": "status",
+      "from": "Pipeline listing (under development) approved",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6135",
+      "project_name": "BIO CNG FOR SUSTAINABLE FUEL SOLUTIONS PROJECT-2",
+      "field": "status",
+      "from": "Under validation (Public comment period open)",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6144",
+      "project_name": "125 MW  SOLAR ENERGY PROJECT IN MADHYA  PRADESH BY SOLAR ARISE",
+      "field": "status",
+      "from": "Under validation (Public comment period open)",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6149",
+      "project_name": "Waste to Compressed BioGas (CBG) Plant 250 TPD at Coimbatore by Refex CBG SPV (Coimbatore)Limited",
+      "field": "status",
+      "from": "Under validation (Public comment period closed)",
+      "to": "Registration requested"
+    },
+    {
+      "project_id": "VCS6150",
+      "project_name": "Waste to Compressed BioGas (CBG) Plant 200 TPD at Salem by Refex CBG SPV (Salem)Limited",
+      "field": "status",
+      "from": "Under validation (Public comment period open)",
+      "to": "Registration requested"
+    },
+    {
+      "project_id": "VCS6158",
+      "project_name": "Solarcraft Power India 15 Private Limited",
+      "field": "status",
+      "from": "Pipeline listing requested (under validation)",
+      "to": "Under validation (Public comment period closed)"
+    },
+    {
+      "project_id": "VCS6161",
+      "project_name": "Agroforestry for Climate and Communities",
+      "field": "status",
+      "from": "Pipeline listing requested (under development)",
+      "to": "Pipeline listing (under development) approved"
+    },
+    {
+      "project_id": "VCS6162",
+      "project_name": "Wind Energy Project KMBL in Gujrat by Powerica",
+      "field": "status",
+      "from": "Pipeline listing requested (under validation)",
+      "to": "Under validation (Public comment period open)"
+    },
+    {
+      "project_id": "VCS6167",
+      "project_name": "SOLAR POWER PROJECT BY GORBEA SOLAR IN RAJASTHAN",
+      "field": "status",
+      "from": "Under validation (Public comment period open)",
+      "to": "Under validation (Public comment period closed)"
+    }
+  ]
 }
