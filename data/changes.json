@@ -88,7 +88,7 @@
       "registry": "VCS",
       "status": "Pipeline listing requested (under development)",
       "issued": 0.0,
-      "state": "Maharashtra"
+      "state": null
     },
     {
       "project_id": "VCS6207",
@@ -271,11 +271,46 @@
   ],
   "changed": [
     {
+      "project_id": "GS441",
+      "project_name": "Electricity generation from mustard crop residues: Tonk India",
+      "field": "state",
+      "from": null,
+      "to": "Rajasthan"
+    },
+    {
+      "project_id": "GS615",
+      "project_name": "Hassan Composite Vermicompost Biogas Project",
+      "field": "state",
+      "from": null,
+      "to": "Karnataka"
+    },
+    {
+      "project_id": "GS628",
+      "project_name": "*PRE_CDM VER Tonk Biomass Project India",
+      "field": "state",
+      "from": null,
+      "to": "Rajasthan"
+    },
+    {
+      "project_id": "GS670",
+      "project_name": "Kolar Biogas Project",
+      "field": "state",
+      "from": null,
+      "to": "Karnataka"
+    },
+    {
       "project_id": "GS1015",
       "project_name": "Ramanagara Biogas Project version 02; 10th November 2010",
       "field": "issued",
       "from": 330721.0,
       "to": 379050.0
+    },
+    {
+      "project_id": "GS1021",
+      "project_name": "Improved Woodstoves in Udaipur - Helping Women and Environment",
+      "field": "state",
+      "from": null,
+      "to": "Rajasthan"
     },
     {
       "project_id": "GS3407",
@@ -320,11 +355,25 @@
       "to": 1218116.0
     },
     {
+      "project_id": "GS5830",
+      "project_name": "Renewable Power Project by Emami Power Ltd",
+      "field": "state",
+      "from": "Uttar Pradesh",
+      "to": "Uttarakhand"
+    },
+    {
       "project_id": "GS6139",
       "project_name": "Solar Water Heater Program in India CPA-5",
       "field": "issued",
       "from": 74560.0,
       "to": 98995.0
+    },
+    {
+      "project_id": "GS6256",
+      "project_name": "Jabalpur biogas project",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
     },
     {
       "project_id": "GS6275",
@@ -339,6 +388,34 @@
       "field": "issued",
       "from": 100825.0,
       "to": 128178.0
+    },
+    {
+      "project_id": "GS6395",
+      "project_name": "Adilabad biogas project",
+      "field": "state",
+      "from": null,
+      "to": "Telangana"
+    },
+    {
+      "project_id": "GS6830",
+      "project_name": "Solar Water Pumps for salt farmers of Kutch",
+      "field": "state",
+      "from": null,
+      "to": "Gujarat"
+    },
+    {
+      "project_id": "GS7137",
+      "project_name": "50 MW Mahoba Solar PV Power Project by M/s Prayatna Developers Pvt. Ltd. at Mahoba UP",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "GS7138",
+      "project_name": "50 MW Kurnool Solar PV Power Project by M/s Prayatna Developers Pvt. Ltd. at Gani Kurnool AP.",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
     },
     {
       "project_id": "GS7534",
@@ -362,6 +439,27 @@
       "to": 62533.0
     },
     {
+      "project_id": "GS7633",
+      "project_name": "Wind power project in Ratlam MP",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "GS7680",
+      "project_name": "10MW biomass power plant at Sangli by Sinewave Power",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
+      "project_id": "GS7761",
+      "project_name": "250 MW Solar Power Project by Clean Solar Power Jodhpur Pvt. Ltd",
+      "field": "state",
+      "from": null,
+      "to": "Rajasthan"
+    },
+    {
       "project_id": "GS7789",
       "project_name": "Wind power project in Maharashtra by TVS Energy Limited",
       "field": "issued",
@@ -374,6 +472,13 @@
       "field": "issued",
       "from": 314103.0,
       "to": 385891.0
+    },
+    {
+      "project_id": "GS11241",
+      "project_name": "Utilization of waste gas from DRI Kiln for power generation in Raipur India",
+      "field": "state",
+      "from": null,
+      "to": "Chhattisgarh"
     },
     {
       "project_id": "GS11409",
@@ -390,11 +495,25 @@
       "to": 139509.0
     },
     {
+      "project_id": "GS11855",
+      "project_name": "Improved Woodstove Project 2 in Udaipur",
+      "field": "state",
+      "from": null,
+      "to": "Rajasthan"
+    },
+    {
       "project_id": "GS12133",
       "project_name": "Energy Interventions for Rural Communities in India VPA – 5 ( Supported by CBM India)",
       "field": "issued",
       "from": 0.0,
       "to": 13418.0
+    },
+    {
+      "project_id": "GS12167",
+      "project_name": "Energy Efficiency Measures at Gera Commerzone Building No. 5 of KRC Infrastructure & Projects Pvt. Ltd. Kharadi Pune",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
     },
     {
       "project_id": "GS12448",
@@ -404,11 +523,25 @@
       "to": 43259.0
     },
     {
+      "project_id": "GS12448",
+      "project_name": "Improved Woodstove Project 3  in Udaipur",
+      "field": "state",
+      "from": null,
+      "to": "Rajasthan"
+    },
+    {
       "project_id": "GS12495",
       "project_name": "GS12494 VPA-1 Distribution of Improved Cookstove by Alphabet Greens",
       "field": "issued",
       "from": 13977.0,
       "to": 178956.0
+    },
+    {
+      "project_id": "GS12767",
+      "project_name": "Satara New Beginning",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
     },
     {
       "project_id": "GS12794",
@@ -425,6 +558,13 @@
       "to": "Registered"
     },
     {
+      "project_id": "VCS481",
+      "project_name": "9 MW Wind Power Project in Tamil Nadu by ACC Limited",
+      "field": "state",
+      "from": null,
+      "to": "Tamil Nadu"
+    },
+    {
       "project_id": "VCS784",
       "project_name": "1.6 MW Bundled Rice Husk Based Cogeneration Plant by M/s Milk food Limited (MFL) in Patiala (Punjab) & Moradabad (U.P) Districts",
       "field": "status",
@@ -437,6 +577,13 @@
       "field": "issued",
       "from": 87644.0,
       "to": 124423.0
+    },
+    {
+      "project_id": "VCS994",
+      "project_name": "TIST Program in India, VCS-001",
+      "field": "state",
+      "from": "Andhra Pradesh",
+      "to": "Tamil Nadu"
     },
     {
       "project_id": "VCS1479",
@@ -516,6 +663,13 @@
       "to": "Verification approval requested"
     },
     {
+      "project_id": "VCS1985",
+      "project_name": "100 MW Bundled Wind Power Project in Anantapuram, Andhra Pradesh",
+      "field": "state",
+      "from": "Karnataka",
+      "to": "Andhra Pradesh"
+    },
+    {
       "project_id": "VCS2019",
       "project_name": "100 MW grid connected Wind Power project in Jamnagar Gujarat, India",
       "field": "status",
@@ -537,6 +691,27 @@
       "to": "Verification approval requested"
     },
     {
+      "project_id": "VCS2243",
+      "project_name": "Wind power project in Madhya Pradesh, India",
+      "field": "state",
+      "from": null,
+      "to": "Gujarat"
+    },
+    {
+      "project_id": "VCS2336",
+      "project_name": "Energy Efficient Cook Stove Implementation in India",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS2530",
+      "project_name": "Facilitating the transition to low emitting electric auto-rickshaws in India",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
       "project_id": "VCS2533",
       "project_name": "Improved Cookstove Programme by SDG13 in India",
       "field": "status",
@@ -544,11 +719,60 @@
       "to": "Verification approval requested"
     },
     {
+      "project_id": "VCS2533",
+      "project_name": "Improved Cookstove Programme by SDG13 in India",
+      "field": "state",
+      "from": "Jammu and Kashmir",
+      "to": "Ladakh"
+    },
+    {
+      "project_id": "VCS2584",
+      "project_name": "Grouped Reforestation Project in Indore, India",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS2604",
+      "project_name": "Grouped CNG Vehicles Project in India",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS2664",
+      "project_name": "Installation of High Efficient Cook Stoves by EKI Energy Services Limited",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS2833",
+      "project_name": "Grouped Reforestation Project by Cropzone Agro Forestry Private Limited",
+      "field": "state",
+      "from": null,
+      "to": "Karnataka"
+    },
+    {
+      "project_id": "VCS2883",
+      "project_name": "Happy Kitchens in Villages of Gujarat and Rajasthan",
+      "field": "state",
+      "from": null,
+      "to": "Gujarat"
+    },
+    {
       "project_id": "VCS2941",
       "project_name": "Global Cookstove Program (EKI Phase 03)",
       "field": "status",
       "from": "Verification approval requested",
       "to": "Registered"
+    },
+    {
+      "project_id": "VCS3007",
+      "project_name": "Installation of high efficiency cookstoves in India by AGS Carbon",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
     },
     {
       "project_id": "VCS3030",
@@ -565,11 +789,221 @@
       "to": "Madhya Pradesh"
     },
     {
+      "project_id": "VCS3032",
+      "project_name": "Global Cookstove Program (EKI Phase 13)",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS3033",
+      "project_name": "Global Cookstove Program (EKI Phase 14)",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS3034",
+      "project_name": "Global Cookstove Program (EKI Phase 15)",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS3039",
+      "project_name": "Global Cookstove Program (EKI Phase 20)",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS3067",
+      "project_name": "Sustainable Agricultural Land Management Project by Amiha Agro Private Limited",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
+      "project_id": "VCS3151",
+      "project_name": "Clean Cooking Access for Women in Rural Maharashtra",
+      "field": "state",
+      "from": "Madhya Pradesh",
+      "to": "Maharashtra"
+    },
+    {
+      "project_id": "VCS3249",
+      "project_name": "Global Cookstove Program (Phase 21)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3250",
+      "project_name": "Global Cookstove Program (Phase 22)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3251",
+      "project_name": "Global Cookstove Program (Phase 23)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3252",
+      "project_name": "Global Cookstove Program (Phase 24)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3253",
+      "project_name": "Global Cookstove Program (Phase 25)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3254",
+      "project_name": "Global Cookstove Program (Phase 26)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3255",
+      "project_name": "Global Cookstove Program (Phase 27)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3256",
+      "project_name": "Global Cookstove Program (Phase 28)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3257",
+      "project_name": "Global Cookstove Program (Phase 29)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3258",
+      "project_name": "Global Cookstove Program (Phase 30)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3259",
+      "project_name": "Global Cookstove Program (Phase 31)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3260",
+      "project_name": "Global Cookstove Program (Phase 32)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3261",
+      "project_name": "Global Cookstove Program (Phase 33)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3263",
+      "project_name": "Global Cookstove Program (Phase 34)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3264",
+      "project_name": "Global Cookstove Program (Phase 35)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3265",
+      "project_name": "Global Cookstove Program (Phase 36)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3266",
+      "project_name": "Global Cookstove Program (Phase 37)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3267",
+      "project_name": "Global Cookstove Program (Phase 38)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3268",
+      "project_name": "Global Cookstove Program (Phase 39)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3269",
+      "project_name": "Global Cookstove Program (Phase 40)",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
+      "project_id": "VCS3373",
+      "project_name": "Providing Low Carbon Irrigation Access To Indian Farmers",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS3413",
+      "project_name": "Installation of high efficiency cookstoves in India by AGS Carbon – Project 2",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
       "project_id": "VCS3555",
       "project_name": "Agroforestry Plantations in the Country by Greenply",
       "field": "issued",
       "from": 0.0,
       "to": 1000.0
+    },
+    {
+      "project_id": "VCS3557",
+      "project_name": "Bundled Solar Power Project by Sun Source Energy Private Limited 01",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS3559",
+      "project_name": "Bundled Solar Power Project by Sun Source Energy Private Limited 02",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
     },
     {
       "project_id": "VCS3572",
@@ -579,11 +1013,25 @@
       "to": 13218.0
     },
     {
+      "project_id": "VCS3658",
+      "project_name": "DISTRIBUTION OF FUEL EFFICIENT IMPROVED COOKSTOVES IN INDIA",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
       "project_id": "VCS3661",
       "project_name": "Strengthening Rural Livelihood Through Carbon Finance: Agroforestry Practices In Moradabad Forest Circle Of Uttar Pradesh",
       "field": "status",
       "from": "Registered",
       "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS3665",
+      "project_name": "Poultry litter to compost using Black Soldier Fly larva in India by Holocene Ecosolutions",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
     },
     {
       "project_id": "VCS3698",
@@ -593,11 +1041,74 @@
       "to": "Verification approval requested"
     },
     {
+      "project_id": "VCS3752",
+      "project_name": "SMG - LED Light Program 1",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS3755",
+      "project_name": "Cookstove distribution project in India",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS3757",
+      "project_name": "Enhancing Lives of communities by distribution of Cookstoves",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS3758",
+      "project_name": "Grouped Cookstove distribution project in India",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS3759",
+      "project_name": "Social development by distribution of Cookstoves in India",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS3760",
+      "project_name": "Social Empowerment by distribution of Cookstoves",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
       "project_id": "VCS3770",
       "project_name": "SMG - Cookstove Program 2",
       "field": "status",
       "from": "Verification approval requested",
       "to": "Registered"
+    },
+    {
+      "project_id": "VCS3800",
+      "project_name": "Grouped Captive Solar Project by EKI Energy Services Limited",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS3821",
+      "project_name": "SHINE - Distribution of LED lightbulbs in India-8",
+      "field": "state",
+      "from": null,
+      "to": "Karnataka"
+    },
+    {
+      "project_id": "VCS3832",
+      "project_name": "Solar Powered Irrigation Services by Claro Energy, India",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
     },
     {
       "project_id": "VCS3889",
@@ -621,11 +1132,67 @@
       "to": "Registration and verification approval requested"
     },
     {
+      "project_id": "VCS3913",
+      "project_name": "Creation of Biodiverse Forests for Land Restoration and Community Development",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
       "project_id": "VCS4025",
       "project_name": "Strengthening rural livelihoods of smallholder farmers in tribal districts of Odisha,India",
       "field": "status",
       "from": "Registered",
       "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS4204",
+      "project_name": "Combating climate change with sustainable agriculture and land use management project by Indian Farmers",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
+      "project_id": "VCS4269",
+      "project_name": "Sustainable cropland management, project by phalada agro Group",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS4271",
+      "project_name": "BAMBOO AFFORESTATION PROJECT IN INDIA",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
+      "project_id": "VCS4274",
+      "project_name": "Incentivizing Sustainable Maize Farming through Carbon Finance",
+      "field": "state",
+      "from": null,
+      "to": "Karnataka"
+    },
+    {
+      "project_id": "VCS4281",
+      "project_name": "OKINAWA EV PROJECT IN INDIA",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS4285",
+      "project_name": "Leveraging carbon finance for smallholder farmers in India",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
+      "project_id": "VCS4382",
+      "project_name": "MSW to Compost through BSF Rearing process",
+      "field": "state",
+      "from": null,
+      "to": "Karnataka"
     },
     {
       "project_id": "VCS4598",
@@ -635,11 +1202,46 @@
       "to": "Registered"
     },
     {
+      "project_id": "VCS4665",
+      "project_name": "SMG - Cookstove Program 24",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS4666",
+      "project_name": "SMG - Cookstove Program 25",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS4680",
+      "project_name": "Wardwizard EV Project In India",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS4775",
+      "project_name": "Grouped Solar Power Project by Indospace Development Management Pvt. Ltd.",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
       "project_id": "VCS4811",
       "project_name": "Panna Afforestation and Reforestation Project",
       "field": "status",
       "from": "Registered",
       "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS4859",
+      "project_name": "SMG Solar Water Pump - Program 01",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
     },
     {
       "project_id": "VCS4984",
@@ -656,11 +1258,53 @@
       "to": "Registration and verification approval requested"
     },
     {
+      "project_id": "VCS5123",
+      "project_name": "GKF AGROFORESTRY PROJECT IN TELANGANA",
+      "field": "state",
+      "from": "Telangana",
+      "to": "Andhra Pradesh"
+    },
+    {
+      "project_id": "VCS5240",
+      "project_name": "Reducing GHG emissions in irrigated crops through micro-irrigation in different agroecological regions of India",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
+      "project_id": "VCS5241",
+      "project_name": "Promotion of dryland horticulture for higher carbon credits and income generation",
+      "field": "state",
+      "from": null,
+      "to": "Karnataka"
+    },
+    {
+      "project_id": "VCS5244",
+      "project_name": "Participatory sustainable regenerative agriculture and agroforestry system for voluntary carbon market",
+      "field": "state",
+      "from": null,
+      "to": "Assam"
+    },
+    {
       "project_id": "VCS5300",
       "project_name": "TVS MOTOR COMPANY ELECTRIC VEHICLE PROJECT IN INDIA",
       "field": "status",
       "from": "Registration and verification approval requested",
       "to": "Registered"
+    },
+    {
+      "project_id": "VCS5300",
+      "project_name": "TVS MOTOR COMPANY ELECTRIC VEHICLE PROJECT IN INDIA",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS5383",
+      "project_name": "Agroforestry plantations in Karnataka for greener tomorrow",
+      "field": "state",
+      "from": null,
+      "to": "Karnataka"
     },
     {
       "project_id": "VCS5482",
@@ -670,11 +1314,39 @@
       "to": "Registered"
     },
     {
+      "project_id": "VCS5595",
+      "project_name": "Improved Agricultural Land Management Grouped Carbon Project In India",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
       "project_id": "VCS5612",
       "project_name": "Biospark CBG Project",
       "field": "status",
       "from": "Registration and verification approval requested",
       "to": "Registered"
+    },
+    {
+      "project_id": "VCS5616",
+      "project_name": "TI CLEAN MOBILITY EV PROJECT IN INDIA",
+      "field": "state",
+      "from": null,
+      "to": "Madhya Pradesh"
+    },
+    {
+      "project_id": "VCS5629",
+      "project_name": "Maharashtra Methane Mission (M3)",
+      "field": "state",
+      "from": null,
+      "to": "Maharashtra"
+    },
+    {
+      "project_id": "VCS5805",
+      "project_name": "Mangrove Mitra: Community-Led Coastal Resilience",
+      "field": "state",
+      "from": null,
+      "to": "West Bengal"
     },
     {
       "project_id": "VCS5894",
@@ -836,6 +1508,13 @@
       "field": "status",
       "from": "Pipeline listing requested (under development)",
       "to": "Pipeline listing (under development) approved"
+    },
+    {
+      "project_id": "VCS6161",
+      "project_name": "Agroforestry for Climate and Communities",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
     },
     {
       "project_id": "VCS6162",

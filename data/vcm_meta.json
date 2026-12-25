@@ -1,9 +1,9 @@
 {
-  "build_date": "2026-12-24",
+  "build_date": "2026-12-25",
   "build_month": "2026-12",
-  "bctp_version": "v2026-08",
+  "bctp_version": "v2026-10",
   "project_count": 2019,
-  "mapped_count": 1348,
+  "mapped_count": 1387,
   "source_handoff": "/content/drive/MyDrive/India_VCM_Full_AutoUpdate_v4/10_github_ready/data/vcm_data.geojson",
   "fields_resolved": {
     "id": "project_id",

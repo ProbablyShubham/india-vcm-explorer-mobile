@@ -436,6 +436,9 @@
         "_registry_pipeline_match": {
           "description": "Registry pipeline match."
         },
+        "approximate_district": {
+          "description": "District containing an unverified registry point. Indicative only; not used as the project's district."
+        },
         "bctp_date_added": {
           "description": "Bctp date added."
         },
@@ -473,10 +476,10 @@
           "description": "Coord correction applied."
         },
         "coord_final_lat": {
-          "description": "Coord final lat."
+          "description": "Latitude of the mapped point (WGS 84). Blank when no location is published."
         },
         "coord_final_lon": {
-          "description": "Coord final lon."
+          "description": "Longitude of the mapped point (WGS 84). Blank when no location is published."
         },
         "coord_geocoded_precision": {
           "description": "Coord geocoded precision."
@@ -554,7 +557,10 @@
           "description": "How the coordinate was obtained. Drives the site's location-confidence classes."
         },
         "geometry_source_archival": {
-          "description": "Geometry source archival."
+          "description": "Source of the full registry geometry kept in the archival dataset."
+        },
+        "geometry_type_archival": {
+          "description": "Geometry type in the archival dataset (Point, MultiPoint, Polygon and so on). The web file carries one point per project."
         },
         "gold_carbon_stream": {
           "description": "Gold carbon stream."
@@ -643,6 +649,18 @@
         "kml_review_flag": {
           "description": "Kml review flag."
         },
+        "location_basis_note": {
+          "description": "Plain-language note on how the mapped point relates to the project's registry locations."
+        },
+        "location_precision": {
+          "description": "What the mapped point represents: site_point, site_area, site_cluster, multiple_sites, dispersed_sites, registry_point, approximate, district_approx, state_approx or not_located."
+        },
+        "location_review_flag": {
+          "description": "True where the location needs review (see location_review_reason)."
+        },
+        "location_review_reason": {
+          "description": "Why the location is flagged for review."
+        },
         "mapping_resolution": {
           "description": "Mapping resolution."
         },
@@ -727,8 +745,23 @@
         "scope": {
           "description": "Scope."
         },
+        "site_count": {
+          "description": "Number of distinct registry site points, for projects with several sites."
+        },
+        "site_spread_km": {
+          "description": "Distance (km) within which 90% of a project's registry sites lie from the mapped site."
+        },
+        "site_states": {
+          "description": "States containing the project's registry sites, for projects with several sites."
+        },
+        "sites_shared_with": {
+          "description": "Other projects whose registry records list the same site coordinates."
+        },
         "state": {
           "description": "State."
+        },
+        "state_check": {
+          "description": "Whether the attributed state was taken from, or agrees with, the state at the mapped location."
         },
         "status_bctp_snapshot": {
           "description": "Status bctp snapshot."
@@ -824,7 +857,7 @@
           "description": "Verra verifier."
         },
         "web_lite_mapping_status": {
-          "description": "Web lite mapping status."
+          "description": "mapped, or the reason no location is published for the project."
         }
       }
     }

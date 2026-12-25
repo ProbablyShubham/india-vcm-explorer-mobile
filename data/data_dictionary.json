@@ -931,6 +931,13 @@
     "example": "True"
   },
   {
+    "field": "approximate_district",
+    "description": "District containing an unverified registry point. Indicative only; not used as the project's district.",
+    "observed_type": "string",
+    "coverage_pct": 13.7,
+    "example": "Durg"
+  },
+  {
     "field": "bctp_date_added",
     "description": "Bctp date added.",
     "observed_type": "string",
@@ -976,8 +983,8 @@
     "field": "broad_kml_not_site_specific",
     "description": "Broad kml not site specific.",
     "observed_type": "boolean",
-    "coverage_pct": 14.0,
-    "example": "True"
+    "coverage_pct": 14.9,
+    "example": "False"
   },
   {
     "field": "buffer_credits_released",
@@ -1016,16 +1023,16 @@
   },
   {
     "field": "coord_final_lat",
-    "description": "Coord final lat.",
+    "description": "Latitude of the mapped point (WGS 84). Blank when no location is published.",
     "observed_type": "number",
-    "coverage_pct": 67.7,
+    "coverage_pct": 68.7,
     "example": "15.317"
   },
   {
     "field": "coord_final_lon",
-    "description": "Coord final lon.",
+    "description": "Longitude of the mapped point (WGS 84). Blank when no location is published.",
     "observed_type": "number",
-    "coverage_pct": 67.7,
+    "coverage_pct": 68.7,
     "example": "75.713"
   },
   {
@@ -1205,10 +1212,17 @@
   },
   {
     "field": "geometry_source_archival",
-    "description": "Geometry source archival.",
+    "description": "Source of the full registry geometry kept in the archival dataset.",
     "observed_type": "string",
-    "coverage_pct": 17.3,
-    "example": "kml_point_placeholder_unverified"
+    "coverage_pct": 100.0,
+    "example": "api_reported_standalone"
+  },
+  {
+    "field": "geometry_type_archival",
+    "description": "Geometry type in the archival dataset (Point, MultiPoint, Polygon and so on). The web file carries one point per project.",
+    "observed_type": "string",
+    "coverage_pct": 81.0,
+    "example": "Point"
   },
   {
     "field": "gold_carbon_stream",
@@ -1414,6 +1428,34 @@
     "example": "False"
   },
   {
+    "field": "location_basis_note",
+    "description": "Plain-language note on how the mapped point relates to the project's registry locations.",
+    "observed_type": "string",
+    "coverage_pct": 7.8,
+    "example": "The registry coordinate is the common geocoded point for the state."
+  },
+  {
+    "field": "location_precision",
+    "description": "What the mapped point represents: site_point, site_area, site_cluster, multiple_sites, dispersed_sites, registry_point, approximate, district_approx, state_approx or not_located.",
+    "observed_type": "string",
+    "coverage_pct": 100.0,
+    "example": "state_approx"
+  },
+  {
+    "field": "location_review_flag",
+    "description": "True where the location needs review (see location_review_reason).",
+    "observed_type": "boolean",
+    "coverage_pct": 100.0,
+    "example": "False"
+  },
+  {
+    "field": "location_review_reason",
+    "description": "Why the location is flagged for review.",
+    "observed_type": "string",
+    "coverage_pct": 0.5,
+    "example": "document-matched state differs from the mapped location"
+  },
+  {
     "field": "mapping_resolution",
     "description": "Mapping resolution.",
     "observed_type": "string",
@@ -1571,21 +1613,21 @@
     "field": "resolved_district",
     "description": "District, from whichever source resolved it.",
     "observed_type": "string",
-    "coverage_pct": 60.9,
-    "example": "Dharwad"
+    "coverage_pct": 50.1,
+    "example": "Kadapa YSR"
   },
   {
     "field": "resolved_location_source",
     "description": "Exactly how the location was derived, so provenance is never lost.",
     "observed_type": "string",
     "coverage_pct": 100.0,
-    "example": "spatial_join_district"
+    "example": "spatial_join_state"
   },
   {
     "field": "resolved_state",
     "description": "State, from whichever source resolved it. See resolved_location_source.",
     "observed_type": "string",
-    "coverage_pct": 72.7,
+    "coverage_pct": 75.6,
     "example": "Karnataka"
   },
   {
@@ -1610,11 +1652,46 @@
     "example": "Renewable Energy"
   },
   {
+    "field": "site_count",
+    "description": "Number of distinct registry site points, for projects with several sites.",
+    "observed_type": "number",
+    "coverage_pct": 0.9,
+    "example": "5"
+  },
+  {
+    "field": "site_spread_km",
+    "description": "Distance (km) within which 90% of a project's registry sites lie from the mapped site.",
+    "observed_type": "number",
+    "coverage_pct": 0.9,
+    "example": "4.5"
+  },
+  {
+    "field": "site_states",
+    "description": "States containing the project's registry sites, for projects with several sites.",
+    "observed_type": "string",
+    "coverage_pct": 0.9,
+    "example": "Andhra Pradesh"
+  },
+  {
+    "field": "sites_shared_with",
+    "description": "Other projects whose registry records list the same site coordinates.",
+    "observed_type": "string",
+    "coverage_pct": 0.1,
+    "example": "VCS1990; VCS1993"
+  },
+  {
     "field": "state",
     "description": "State.",
     "observed_type": "unknown",
     "coverage_pct": 0.0,
     "example": null
+  },
+  {
+    "field": "state_check",
+    "description": "Whether the attributed state was taken from, or agrees with, the state at the mapped location.",
+    "observed_type": "string",
+    "coverage_pct": 100.0,
+    "example": "assigned_from_location"
   },
   {
     "field": "status_bctp_snapshot",
@@ -1835,9 +1912,9 @@
   },
   {
     "field": "web_lite_mapping_status",
-    "description": "Web lite mapping status.",
+    "description": "mapped, or the reason no location is published for the project.",
     "observed_type": "string",
-    "coverage_pct": 14.0,
-    "example": "not_mapped_broad_kml_footprint"
+    "coverage_pct": 100.0,
+    "example": "mapped"
   }
 ]

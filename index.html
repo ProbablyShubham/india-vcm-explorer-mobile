@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Open, project-level data for India&#x27;s voluntary carbon market. Map every registered carbon offset project by registry, category, developer, methodology, geography and credit issuance — with the provenance of every location shown, not hidden.">
 
 <link rel="manifest" href="site.webmanifest">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://indiavcm.com/#website", "url": "https://indiavcm.com/", "name": "India VCM Explorer", "description": "Open, project-level data for India's voluntary carbon market. Map every registered carbon offset project by registry, category, developer, methodology, geography and credit issuance — with the provenance of every location shown, not hidden.", "creator": {"@id": "https://indiavcm.com/#shubham-love"}}, {"@type": "Person", "@id": "https://indiavcm.com/#shubham-love", "name": "Shubham Love", "url": "https://www.linkedin.com/in/shubhamlove/", "sameAs": ["https://www.linkedin.com/in/shubhamlove/"], "description": "Shubham Love is an environmental policy analyst and a graduate from the University of Pennsylvania."}, {"@type": "Dataset", "@id": "https://indiavcm.com/#dataset", "name": "India Voluntary Carbon Market Project Dataset", "description": "Open, project-level data for India's voluntary carbon market. Map every registered carbon offset project by registry, category, developer, methodology, geography and credit issuance — with the provenance of every location shown, not hidden.", "url": "https://indiavcm.com/data/", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Person", "name": "Shubham Love", "url": "https://www.linkedin.com/in/shubhamlove/"}, "spatialCoverage": {"@type": "Place", "name": "India"}, "dateModified": "2026-12-24", "version": "v2026-08", "isAccessibleForFree": true, "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://indiavcm.com/data/vcm_data.csv"}, {"@type": "DataDownload", "encodingFormat": "application/geo+json", "contentUrl": "https://indiavcm.com/data/vcm_data.geojson"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://indiavcm.com/#website", "url": "https://indiavcm.com/", "name": "India VCM Explorer", "description": "Open, project-level data for India's voluntary carbon market. Map every registered carbon offset project by registry, category, developer, methodology, geography and credit issuance — with the provenance of every location shown, not hidden.", "creator": {"@id": "https://indiavcm.com/#shubham-love"}}, {"@type": "Person", "@id": "https://indiavcm.com/#shubham-love", "name": "Shubham Love", "url": "https://www.linkedin.com/in/shubhamlove/", "sameAs": ["https://www.linkedin.com/in/shubhamlove/"], "description": "Shubham Love is an environmental policy analyst and a graduate from the University of Pennsylvania."}, {"@type": "Dataset", "@id": "https://indiavcm.com/#dataset", "name": "India Voluntary Carbon Market Project Dataset", "description": "Open, project-level data for India's voluntary carbon market. Map every registered carbon offset project by registry, category, developer, methodology, geography and credit issuance — with the provenance of every location shown, not hidden.", "url": "https://indiavcm.com/data/", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Person", "name": "Shubham Love", "url": "https://www.linkedin.com/in/shubhamlove/"}, "spatialCoverage": {"@type": "Place", "name": "India"}, "dateModified": "2026-12-25", "version": "v2026-10", "isAccessibleForFree": true, "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://indiavcm.com/data/vcm_data.csv"}, {"@type": "DataDownload", "encodingFormat": "application/geo+json", "contentUrl": "https://indiavcm.com/data/vcm_data.geojson"}]}]}</script>
 
 <script>
 /* Resolve the site base once, so the same build works on a custom domain and
@@ -32,7 +32,7 @@
   }
   window.__VCM_BASE__ = base;
 })();
-window.__VCM_CONFIG__ = {"siteUrl": "https://indiavcm.com", "author": "Shubham Love", "authorUrl": "https://www.linkedin.com/in/shubhamlove/", "newsBase": "https://probablyshubham.github.io/indiavcm_news/", "newsFallbackBase": "https://raw.githubusercontent.com/ProbablyShubham/indiavcm_news/main/", "enableNews": true, "plotlyUrl": "https://cdn.plot.ly/plotly-2.32.0.min.js", "buildDate": "2026-12-24", "ga4MeasurementId": "G-HGMCDMTB5H", "cartoBasemapKey": "cb1_2jab_1_00a44855dab51aeaa4998352"};
+window.__VCM_CONFIG__ = {"siteUrl": "https://indiavcm.com", "author": "Shubham Love", "authorUrl": "https://www.linkedin.com/in/shubhamlove/", "newsBase": "https://probablyshubham.github.io/indiavcm_news/", "newsFallbackBase": "https://raw.githubusercontent.com/ProbablyShubham/indiavcm_news/main/", "enableNews": true, "plotlyUrl": "https://cdn.plot.ly/plotly-2.32.0.min.js", "buildDate": "2026-12-25", "ga4MeasurementId": "G-HGMCDMTB5H", "cartoBasemapKey": "cb1_2jab_1_00a44855dab51aeaa4998352"};
 </script>
 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -4123,7 +4123,7 @@ function rpAgg(rows,fn){const m=new Map();rows.forEach(p=>{const k=fn(p);if(k==n
   return [...m.values()].sort((a,b)=>b.n-a.n||b.issued-a.issued);}
 function rpRate(o){return o.issued>0?100*o.retired/o.issued:0;}
 function rpWorkspaceUsed(){const w=VCM.workspace||{};if(V10.mobile)return false;
-  const allClasses=8;return !!(V10.workspaceVisited||w.spatialIds||(w.hiddenIds&&w.hiddenIds.size)||(w.compareIds&&w.compareIds.size)||(w.localLayers&&w.localLayers.length)||(w.locationClasses&&w.locationClasses.size<allClasses));}
+  const allClasses=Object.keys(LOCATION_LABELS).filter(k=>k!=='unlocated').length;return !!(V10.workspaceVisited||w.spatialIds||(w.hiddenIds&&w.hiddenIds.size)||(w.compareIds&&w.compareIds.size)||(w.localLayers&&w.localLayers.length)||(w.locationClasses&&w.locationClasses.size<allClasses));}
 function rpViewDiffers(){return filtersActive()||filtered().length!==VCM.projects.length;}
 function rpRows(scope){return scope==='filtered'?filtered():VCM.projects;}
 function rpTitle(){return 'India Voluntary Carbon Market: Project Report';}
@@ -4291,8 +4291,8 @@ async function vcmBuildReportDoc(opts){
   /* 9 Data quality and coverage */
   content.push(Object.assign(rpH2('9','Data quality and coverage'),{pageBreak:'before'}));
   const locs=rpAgg(rows,p=>typeof locationClass==='function'?locationClass(p):p._confidence);
-  const LL=(typeof LOCATION_LABELS!=='undefined'?LOCATION_LABELS:{});LL.unlocated=LL.unlocated||'Not located';
-  content.push(rpP('How each project was placed on the map. Registry site geometry is the most precise; district or state approximations mark a representative point rather than a surveyed site.'));
+  const LL=Object.assign({},(typeof LOCATION_LABELS!=='undefined'?LOCATION_LABELS:{}));LL.unlocated=LL.unlocated||'Not located';
+  content.push(rpP('How each project was placed on the map. Registry site geometry is the most precise. Projects with several registry sites are shown at one of their actual sites. District or state approximations and unverified registry points mark a representative point rather than a surveyed site.'));
   content.push(rpTable(['Location basis','Projects','Share'],locs.map(x=>[LL[x.key]||(CONFIDENCE[x.key]?CONFIDENCE[x.key].label:x.key),fmtInt(x.n),fmtPct(100*x.n/Math.max(1,s.total))]),['*',60,60],[1,2]));
   const vint=rows.filter(p=>p._vintage!=null).length;
   const tiers=rpAgg(rows,p=>p.emissions_disagreement_tier);
@@ -4357,6 +4357,7 @@ async function vcmBuildReportDoc(opts){
   /* Methods and sources */
   content.push(Object.assign({text:'Methods and sources',style:'h2',tocItem:true},{pageBreak:'before'}));
   content.push(rpP('The project universe is the Berkeley Carbon Trading Project (BCTP) Voluntary Registry Offsets Database, filtered to projects in India listed by Verra (VCS), Gold Standard and ISO. Project details are refreshed from Verra’s public registry and the Gold Standard public API where available. Locations come from registry-published site geometry where it exists; otherwise a point is placed from the stated district or state, and the report marks the difference in section 9.'));
+  content.push(rpP('Each project appears once on the map. A single registry point is shown as published. A project area or line is shown at a point inside it. A project with several registry sites is shown at the actual site nearest the median of its sites, with the number of sites and their spread recorded in the data. Registry points that match a country-level or state-level geocode, fall outside India, or are shared with other projects are not shown as sites. State attribution uses the Survey of India state boundaries at the mapped location; a district is given only when it lies in that state and, for several sites, holds at least three quarters of them.'));
   content.push(rpP('Credit figures are as reported by the registries at the data build date and are not adjusted. Category labels follow BCTP’s own scope categories. All figures in this report are computed from the same dataset that powers indiavcm.com.'));
   content.push({text:'Required source citation',style:'h3'});
   content.push(rpP(REPORT_CFG.citation));
@@ -4426,6 +4427,103 @@ function renderReportPreview(){
 }
 PANEL_INIT.report={fn:renderReportPreview,refresh:renderReportPreview};
 document.addEventListener('vcm:filters',()=>{if(VCM.view.tab==='report')renderReportPreview();});
+
+/* ---------- Location precision ---------- */
+const LOCATION_PRECISION_LABELS={
+  site_point:'Registry site point',
+  site_area:'Point within the registry project area',
+  site_cluster:'Cluster of registry sites',
+  multiple_sites:'One of several registry sites',
+  dispersed_sites:'One of several widely spread registry sites',
+  registry_point:'Registry-reported project coordinate',
+  approximate:'Approximate registry point (not verified)',
+  district_approx:'District-level approximation',
+  state_approx:'State-level approximation',
+  not_located:'Not located'
+};
+function locPrecision(p){const v=p&&p.location_precision;return (typeof v==='string'&&v)?v:null;}
+
+const _classifyConfidenceBase=classifyConfidence;
+classifyConfidence=function(p){
+  const lp=locPrecision(p);
+  if(p._lat==null||p._lon==null||lp==='not_located')return 'unlocated';
+  if(lp==='site_point'||lp==='site_area'||lp==='site_cluster')return 'site';
+  if(lp==='multiple_sites'||lp==='dispersed_sites'||lp==='approximate'||lp==='district_approx'||lp==='state_approx')return 'representative';
+  return _classifyConfidenceBase(p);
+};
+
+(function(){
+  const order=['site','multi','corrected','district','state','offshore','outside','flagged','other'];
+  const old=Object.assign({},LOCATION_LABELS);
+  old.multi='Several registry sites';
+  old.flagged='Approximate registry point';
+  Object.keys(LOCATION_LABELS).forEach(k=>delete LOCATION_LABELS[k]);
+  order.forEach(k=>{if(old[k])LOCATION_LABELS[k]=old[k];});
+  Object.keys(old).forEach(k=>{if(!(k in LOCATION_LABELS)&&k!=='unlocated')LOCATION_LABELS[k]=old[k];});
+  if(VCM.workspace&&VCM.workspace.locationClasses)VCM.workspace.locationClasses.add('multi');
+})();
+
+const _locationClassBase=locationClass;
+locationClass=function(p){
+  if(p._lat==null||p._lon==null)return 'unlocated';
+  const lp=locPrecision(p);
+  if(lp==='site_point'||lp==='site_area'||lp==='site_cluster'||lp==='registry_point')return _locationClassBase(p)==='corrected'?'corrected':'site';
+  if(lp==='multiple_sites'||lp==='dispersed_sites')return 'multi';
+  if(lp==='approximate')return 'flagged';
+  if(lp==='district_approx')return 'district';
+  if(lp==='state_approx')return 'state';
+  return _locationClassBase(p);
+};
+
+/* Approximate registry points are drawn as rings rather than filled discs. */
+const _markerForLoc=markerFor;
+markerFor=function(p){
+  const m=_markerForLoc(p);
+  if(locPrecision(p)==='approximate'&&m&&m.setStyle){
+    const col=colorFor(p);m.setStyle({color:col,weight:1.6,fillOpacity:0,opacity:1});
+  }
+  return m;
+};
+
+const _renderLegendLoc=renderLegend;
+renderLegend=function(){
+  _renderLegendLoc.apply(this,arguments);
+  const host=$('#legend');if(!host)return;
+  const sym=host.querySelector('.lg-sym');if(!sym||sym.querySelector('.lg-approx'))return;
+  const any=(VCM.projects||[]).some(p=>locPrecision(p)==='approximate'&&p._lat!=null);
+  if(!any)return;
+  sym.insertAdjacentHTML('beforeend','<span class="lg-approx"><svg width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>Approximate location</span>');
+};
+
+/* Project drawer: how the mapped point relates to the project's registry locations. */
+function locationNoteHtml(p){
+  const lp=locPrecision(p);if(!lp)return '';
+  const parts=[];
+  const n=Number(p.site_count),spread=Number(p.site_spread_km);
+  if(n>1){
+    parts.push('Shown at one of '+fmtInt(n)+' registry sites'+(isFinite(spread)&&spread>0?'; 90% of sites lie within '+fmtInt(Math.round(spread))+' km of it':'')+'.');
+    if(p.site_states&&String(p.site_states).indexOf(';')>-1)parts.push('Sites in: '+esc(p.site_states)+'.');
+  }
+  if(lp==='approximate'){
+    parts.push('The registry reports this point for the project, but it could not be verified against a site boundary.');
+    if(p.approximate_district)parts.push('The point lies in '+esc(p.approximate_district)+' district.');
+  }
+  if(lp==='state_approx')parts.push('The point represents the state, not a project site.');
+  if(lp==='district_approx')parts.push('The point represents the district, not a project site.');
+  if(p.sites_shared_with)parts.push('Some registry site coordinates are also listed for '+esc(p.sites_shared_with)+'.');
+  return '<div class="detail-section loc-note"><h4>Location</h4><p style="font-size:12px;color:var(--ink-2);margin:0">'+
+    esc(LOCATION_PRECISION_LABELS[lp]||lp)+(parts.length?'. '+parts.join(' '):'.')+'</p></div>';
+}
+const _openDetailLoc=openDetail;
+openDetail=function(p){
+  _openDetailLoc.apply(this,arguments);
+  try{
+    const body=$('#detailBody');if(!body||body.querySelector('.loc-note'))return;
+    const html=locationNoteHtml(p);if(!html)return;
+    const dl=body.querySelector('dl.kv');
+    if(dl)dl.insertAdjacentHTML('afterend',html);else body.insertAdjacentHTML('afterbegin',html);
+  }catch(e){}
+};
 
 </script>
 </body>
