@@ -934,7 +934,7 @@
     "field": "approximate_district",
     "description": "District containing an unverified registry point. Indicative only; not used as the project's district.",
     "observed_type": "string",
-    "coverage_pct": 13.7,
+    "coverage_pct": 4.4,
     "example": "Durg"
   },
   {
@@ -1025,14 +1025,14 @@
     "field": "coord_final_lat",
     "description": "Latitude of the mapped point (WGS 84). Blank when no location is published.",
     "observed_type": "number",
-    "coverage_pct": 68.7,
+    "coverage_pct": 69.3,
     "example": "15.317"
   },
   {
     "field": "coord_final_lon",
     "description": "Longitude of the mapped point (WGS 84). Blank when no location is published.",
     "observed_type": "number",
-    "coverage_pct": 68.7,
+    "coverage_pct": 69.3,
     "example": "75.713"
   },
   {
@@ -1431,7 +1431,7 @@
     "field": "location_basis_note",
     "description": "Plain-language note on how the mapped point relates to the project's registry locations.",
     "observed_type": "string",
-    "coverage_pct": 7.8,
+    "coverage_pct": 7.9,
     "example": "The registry coordinate is the common geocoded point for the state."
   },
   {
@@ -1452,8 +1452,8 @@
     "field": "location_review_reason",
     "description": "Why the location is flagged for review.",
     "observed_type": "string",
-    "coverage_pct": 0.5,
-    "example": "document-matched state differs from the mapped location"
+    "coverage_pct": 13.9,
+    "example": "site coordinates also listed under VCS1942, VCS2833, VCS3821, VCS4224, VCS4274, VCS4382, VCS5241, VCS5383"
   },
   {
     "field": "mapping_resolution",
@@ -1613,7 +1613,7 @@
     "field": "resolved_district",
     "description": "District, from whichever source resolved it.",
     "observed_type": "string",
-    "coverage_pct": 50.1,
+    "coverage_pct": 50.0,
     "example": "Kadapa YSR"
   },
   {
@@ -1627,7 +1627,7 @@
     "field": "resolved_state",
     "description": "State, from whichever source resolved it. See resolved_location_source.",
     "observed_type": "string",
-    "coverage_pct": 75.6,
+    "coverage_pct": 69.4,
     "example": "Karnataka"
   },
   {
@@ -1676,8 +1676,8 @@
     "field": "sites_shared_with",
     "description": "Other projects whose registry records list the same site coordinates.",
     "observed_type": "string",
-    "coverage_pct": 0.1,
-    "example": "VCS1990; VCS1993"
+    "coverage_pct": 12.5,
+    "example": "VCS1942; VCS2833; VCS3821; VCS4224; VCS4274; VCS4382; VCS5241; VCS5383"
   },
   {
     "field": "state",

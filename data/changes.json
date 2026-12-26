@@ -32,7 +32,7 @@
       "registry": "VCS",
       "status": "Under validation (Public comment period closed)",
       "issued": 0.0,
-      "state": "Maharashtra"
+      "state": null
     },
     {
       "project_id": "VCS6146",
@@ -224,7 +224,7 @@
       "registry": "VCS",
       "status": "Pipeline listing (under development) approved",
       "issued": 0.0,
-      "state": "Uttar Pradesh"
+      "state": null
     },
     {
       "project_id": "VCS6328",
@@ -670,11 +670,25 @@
       "to": "Andhra Pradesh"
     },
     {
+      "project_id": "VCS1990",
+      "project_name": "40MW Bundled Solar Project in Telangana, India",
+      "field": "state",
+      "from": "Karnataka",
+      "to": null
+    },
+    {
       "project_id": "VCS2019",
       "project_name": "100 MW grid connected Wind Power project in Jamnagar Gujarat, India",
       "field": "status",
       "from": "Registered",
       "to": "Verification approval requested"
+    },
+    {
+      "project_id": "VCS2023",
+      "project_name": "Renewable Solar Power Project By Rishabh Renergy",
+      "field": "state",
+      "from": "Karnataka",
+      "to": null
     },
     {
       "project_id": "VCS2058",
@@ -705,6 +719,20 @@
       "to": null
     },
     {
+      "project_id": "VCS2461",
+      "project_name": "Convergence Energy Services Ltd. (CESL) EV Charging Infrastructure Project",
+      "field": "state",
+      "from": "Delhi",
+      "to": null
+    },
+    {
+      "project_id": "VCS2515",
+      "project_name": "Sustainable Agricultural Land Management Grouped Project in India",
+      "field": "state",
+      "from": "Madhya Pradesh",
+      "to": null
+    },
+    {
       "project_id": "VCS2530",
       "project_name": "Facilitating the transition to low emitting electric auto-rickshaws in India",
       "field": "state",
@@ -726,32 +754,39 @@
       "to": "Ladakh"
     },
     {
-      "project_id": "VCS2584",
-      "project_name": "Grouped Reforestation Project in Indore, India",
+      "project_id": "VCS2657",
+      "project_name": "SHINE – Distribution of LED Lightbulbs in India-3",
       "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
+      "from": "Madhya Pradesh",
+      "to": null
     },
     {
-      "project_id": "VCS2604",
-      "project_name": "Grouped CNG Vehicles Project in India",
+      "project_id": "VCS2658",
+      "project_name": "SHINE – Distribution of LED Lightbulbs in India-4",
       "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
+      "from": "Madhya Pradesh",
+      "to": null
     },
     {
-      "project_id": "VCS2664",
-      "project_name": "Installation of High Efficient Cook Stoves by EKI Energy Services Limited",
+      "project_id": "VCS2700",
+      "project_name": "SHINE - Distribution of LED lightbulbs in India-6",
       "field": "state",
-      "from": null,
-      "to": "Assam"
+      "from": "Uttar Pradesh",
+      "to": null
     },
     {
-      "project_id": "VCS2833",
-      "project_name": "Grouped Reforestation Project by Cropzone Agro Forestry Private Limited",
+      "project_id": "VCS2701",
+      "project_name": "SHINE - Distribution of LED lightbulbs in India-7",
       "field": "state",
-      "from": null,
-      "to": "Karnataka"
+      "from": "Andhra Pradesh",
+      "to": null
+    },
+    {
+      "project_id": "VCS2867",
+      "project_name": "Sustainable Agricultural Land Management Project by Om Organic  Cotton",
+      "field": "state",
+      "from": "Himachal Pradesh",
+      "to": null
     },
     {
       "project_id": "VCS2883",
@@ -768,11 +803,25 @@
       "to": "Registered"
     },
     {
-      "project_id": "VCS3007",
-      "project_name": "Installation of high efficiency cookstoves in India by AGS Carbon",
+      "project_id": "VCS2959",
+      "project_name": "Reforestation Project in Meghalaya by Shillong Bamboo",
       "field": "state",
-      "from": null,
-      "to": "Maharashtra"
+      "from": "Meghalaya",
+      "to": null
+    },
+    {
+      "project_id": "VCS2960",
+      "project_name": "Changing Lives via Improved Cooking Initiative - India",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS2991",
+      "project_name": "Poultry Litter to CBG Project by M/s Solika Energy Pvt. Ltd.",
+      "field": "state",
+      "from": "Telangana",
+      "to": null
     },
     {
       "project_id": "VCS3030",
@@ -817,11 +866,25 @@
       "to": null
     },
     {
-      "project_id": "VCS3067",
-      "project_name": "Sustainable Agricultural Land Management Project by Amiha Agro Private Limited",
+      "project_id": "VCS3053",
+      "project_name": "Sustainable Agricultural Land Management Project by Greneity",
       "field": "state",
-      "from": null,
-      "to": "Maharashtra"
+      "from": "Punjab",
+      "to": null
+    },
+    {
+      "project_id": "VCS3059",
+      "project_name": "Replacement of ICLs with LED lamps in Gujarat, India",
+      "field": "state",
+      "from": "Gujarat",
+      "to": null
+    },
+    {
+      "project_id": "VCS3115",
+      "project_name": "Sustainable agricultural practices for carbon sequestration by Organic and Natural farming groups",
+      "field": "state",
+      "from": "Karnataka",
+      "to": null
     },
     {
       "project_id": "VCS3151",
@@ -831,144 +894,46 @@
       "to": "Maharashtra"
     },
     {
-      "project_id": "VCS3249",
-      "project_name": "Global Cookstove Program (Phase 21)",
+      "project_id": "VCS3158",
+      "project_name": "Distribution of energy efficient cookstoves in India-2",
       "field": "state",
-      "from": null,
-      "to": "Assam"
+      "from": "Uttar Pradesh",
+      "to": null
     },
     {
-      "project_id": "VCS3250",
-      "project_name": "Global Cookstove Program (Phase 22)",
+      "project_id": "VCS3160",
+      "project_name": "Distribution of energy efficient cookstoves in India-4",
       "field": "state",
-      "from": null,
-      "to": "Assam"
+      "from": "Jharkhand",
+      "to": null
     },
     {
-      "project_id": "VCS3251",
-      "project_name": "Global Cookstove Program (Phase 23)",
+      "project_id": "VCS3240",
+      "project_name": "The Core Carbon",
       "field": "state",
-      "from": null,
-      "to": "Assam"
+      "from": "Odisha",
+      "to": null
     },
     {
-      "project_id": "VCS3252",
-      "project_name": "Global Cookstove Program (Phase 24)",
+      "project_id": "VCS3245",
+      "project_name": "DISTRIBUTION OF HOUSEHOLD BIOGAS IN RURAL AREAS OF INDIA-2",
       "field": "state",
-      "from": null,
-      "to": "Assam"
+      "from": "Kerala",
+      "to": null
     },
     {
-      "project_id": "VCS3253",
-      "project_name": "Global Cookstove Program (Phase 25)",
+      "project_id": "VCS3346",
+      "project_name": "DEVELOPING CARBON FINANCE PROJECT FOR FARMERS ADOPTING REGENERATIVE AGRICULTURE PRACTICES IN THE INDO-GANGETIC PLAINS",
       "field": "state",
-      "from": null,
-      "to": "Assam"
+      "from": "Delhi",
+      "to": null
     },
     {
-      "project_id": "VCS3254",
-      "project_name": "Global Cookstove Program (Phase 26)",
+      "project_id": "VCS3355",
+      "project_name": "Methane Avoidance through Biomining of Legacy Waste in India",
       "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3255",
-      "project_name": "Global Cookstove Program (Phase 27)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3256",
-      "project_name": "Global Cookstove Program (Phase 28)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3257",
-      "project_name": "Global Cookstove Program (Phase 29)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3258",
-      "project_name": "Global Cookstove Program (Phase 30)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3259",
-      "project_name": "Global Cookstove Program (Phase 31)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3260",
-      "project_name": "Global Cookstove Program (Phase 32)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3261",
-      "project_name": "Global Cookstove Program (Phase 33)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3263",
-      "project_name": "Global Cookstove Program (Phase 34)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3264",
-      "project_name": "Global Cookstove Program (Phase 35)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3265",
-      "project_name": "Global Cookstove Program (Phase 36)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3266",
-      "project_name": "Global Cookstove Program (Phase 37)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3267",
-      "project_name": "Global Cookstove Program (Phase 38)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3268",
-      "project_name": "Global Cookstove Program (Phase 39)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
-    },
-    {
-      "project_id": "VCS3269",
-      "project_name": "Global Cookstove Program (Phase 40)",
-      "field": "state",
-      "from": null,
-      "to": "Assam"
+      "from": "Himachal Pradesh",
+      "to": null
     },
     {
       "project_id": "VCS3373",
@@ -978,11 +943,32 @@
       "to": null
     },
     {
-      "project_id": "VCS3413",
-      "project_name": "Installation of high efficiency cookstoves in India by AGS Carbon – Project 2",
+      "project_id": "VCS3431",
+      "project_name": "SUSTAINABLE AGRICULTURAL PRACTICES IN INDIA",
       "field": "state",
-      "from": null,
-      "to": "Maharashtra"
+      "from": "Karnataka",
+      "to": null
+    },
+    {
+      "project_id": "VCS3476",
+      "project_name": "CORE CARBON VANAM IN JHARKHAND STATE 2",
+      "field": "state",
+      "from": "Jharkhand",
+      "to": null
+    },
+    {
+      "project_id": "VCS3480",
+      "project_name": "CORE CARBON VANAM IN JHARKHAND STATE",
+      "field": "state",
+      "from": "West Bengal",
+      "to": null
+    },
+    {
+      "project_id": "VCS3486",
+      "project_name": "CORE CARBON VANAM(SERICULTURE) IN ODISHA STATE",
+      "field": "state",
+      "from": "Odisha",
+      "to": null
     },
     {
       "project_id": "VCS3555",
@@ -1006,6 +992,20 @@
       "to": null
     },
     {
+      "project_id": "VCS3565",
+      "project_name": "Core Farming in Jharkhand",
+      "field": "state",
+      "from": "West Bengal",
+      "to": null
+    },
+    {
+      "project_id": "VCS3568",
+      "project_name": "CORE CARBON SERICULTURE PLANTATION IN ODISHA STATE",
+      "field": "state",
+      "from": "Odisha",
+      "to": null
+    },
+    {
       "project_id": "VCS3572",
       "project_name": "GROUPED AGROFORESTRY PROJECT IN VARIOUS STATES OF INDIA",
       "field": "issued",
@@ -1013,11 +1013,18 @@
       "to": 13218.0
     },
     {
-      "project_id": "VCS3658",
-      "project_name": "DISTRIBUTION OF FUEL EFFICIENT IMPROVED COOKSTOVES IN INDIA",
+      "project_id": "VCS3643",
+      "project_name": "SUSTAINABLE COTTON CULTIVATION IN SAURASHTRA REGION, INDIA",
       "field": "state",
-      "from": null,
-      "to": "Maharashtra"
+      "from": "Gujarat",
+      "to": null
+    },
+    {
+      "project_id": "VCS3657",
+      "project_name": "Grouped Commercial Vehicle EV Project in India",
+      "field": "state",
+      "from": "Delhi",
+      "to": null
     },
     {
       "project_id": "VCS3661",
@@ -1041,46 +1048,11 @@
       "to": "Verification approval requested"
     },
     {
-      "project_id": "VCS3752",
-      "project_name": "SMG - LED Light Program 1",
+      "project_id": "VCS3702",
+      "project_name": "Enhancing Rural Livelihoods through Carbon Sequestration by adopting Agro-forestry practices and Natural Climate Solutions",
       "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
-    },
-    {
-      "project_id": "VCS3755",
-      "project_name": "Cookstove distribution project in India",
-      "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
-    },
-    {
-      "project_id": "VCS3757",
-      "project_name": "Enhancing Lives of communities by distribution of Cookstoves",
-      "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
-    },
-    {
-      "project_id": "VCS3758",
-      "project_name": "Grouped Cookstove distribution project in India",
-      "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
-    },
-    {
-      "project_id": "VCS3759",
-      "project_name": "Social development by distribution of Cookstoves in India",
-      "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
-    },
-    {
-      "project_id": "VCS3760",
-      "project_name": "Social Empowerment by distribution of Cookstoves",
-      "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
+      "from": "Chhattisgarh",
+      "to": null
     },
     {
       "project_id": "VCS3770",
@@ -1090,24 +1062,24 @@
       "to": "Registered"
     },
     {
-      "project_id": "VCS3800",
-      "project_name": "Grouped Captive Solar Project by EKI Energy Services Limited",
+      "project_id": "VCS3819",
+      "project_name": "DEVELOPING VOLUNTARY CARBON MARKET  PROJECT FOR FARMERS ADOPTNG  ALTERNATE WETTING AND DRYING (AWD)  METHOD FOR RICE CULTIVATION",
       "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
-    },
-    {
-      "project_id": "VCS3821",
-      "project_name": "SHINE - Distribution of LED lightbulbs in India-8",
-      "field": "state",
-      "from": null,
-      "to": "Karnataka"
+      "from": "Haryana",
+      "to": null
     },
     {
       "project_id": "VCS3832",
       "project_name": "Solar Powered Irrigation Services by Claro Energy, India",
       "field": "state",
       "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS3848",
+      "project_name": "Climate Action Through Improved Cooking Access In Indo-Gangetic Plains",
+      "field": "state",
+      "from": "Uttar Pradesh",
       "to": null
     },
     {
@@ -1125,6 +1097,27 @@
       "to": "Withdrawn"
     },
     {
+      "project_id": "VCS3904",
+      "project_name": "Shine I – Distribution of LED Lightbulbs in South India",
+      "field": "state",
+      "from": "Tamil Nadu",
+      "to": null
+    },
+    {
+      "project_id": "VCS3905",
+      "project_name": "Shine I – Distribution of LED Lightbulbs in North India",
+      "field": "state",
+      "from": "Rajasthan",
+      "to": null
+    },
+    {
+      "project_id": "VCS3907",
+      "project_name": "Shine I – Distribution of LED Lightbulbs in East India",
+      "field": "state",
+      "from": "Jharkhand",
+      "to": null
+    },
+    {
       "project_id": "VCS3913",
       "project_name": "Creation of Biodiverse Forests for Land Restoration and Community Development",
       "field": "status",
@@ -1132,11 +1125,11 @@
       "to": "Registration and verification approval requested"
     },
     {
-      "project_id": "VCS3913",
-      "project_name": "Creation of Biodiverse Forests for Land Restoration and Community Development",
+      "project_id": "VCS4010",
+      "project_name": "Installation of Solar Water Pump",
       "field": "state",
-      "from": null,
-      "to": "Maharashtra"
+      "from": "Chhattisgarh",
+      "to": null
     },
     {
       "project_id": "VCS4025",
@@ -1146,11 +1139,46 @@
       "to": "Verification approval requested"
     },
     {
-      "project_id": "VCS4204",
-      "project_name": "Combating climate change with sustainable agriculture and land use management project by Indian Farmers",
+      "project_id": "VCS4031",
+      "project_name": "Agroforestry Plantation of ITC Limited In Selected Regions of North India",
       "field": "state",
-      "from": null,
-      "to": "Maharashtra"
+      "from": "Punjab",
+      "to": null
+    },
+    {
+      "project_id": "VCS4032",
+      "project_name": "Improved Agricultural Practices for Rice Cultivation in India",
+      "field": "state",
+      "from": "West Bengal",
+      "to": null
+    },
+    {
+      "project_id": "VCS4052",
+      "project_name": "MITIGATING CLIMATE CHANGE AND ENHANCING RURAL LIVELIHOODS THROUGH PLANTATIONS RAISED TO PROVIDE RAW MATERIAL TO THE PAPER INDUSTRY",
+      "field": "state",
+      "from": "Chhattisgarh",
+      "to": null
+    },
+    {
+      "project_id": "VCS4063",
+      "project_name": "VCS PROJECT FOR FARMERS ADOPTING ALTERNATE WETTING AND DRYING (AWD) METHOD FOR RICE CULTIVATION IN MADHYA  PRADESH",
+      "field": "state",
+      "from": "Madhya Pradesh",
+      "to": null
+    },
+    {
+      "project_id": "VCS4202",
+      "project_name": "SUSTAINABLE AND CLIMATE RESILIENT CROPLAND MANAGEMENT, AGROFORESTRY, AND LIVELIHOOD ENHANCEMENT PROJECT",
+      "field": "state",
+      "from": "Rajasthan",
+      "to": null
+    },
+    {
+      "project_id": "VCS4258",
+      "project_name": "SUSTAINABLE AGRICULTURAL PRACTICES IN WHEAT AND MAIZE CULTIVATION",
+      "field": "state",
+      "from": "Madhya Pradesh",
+      "to": null
     },
     {
       "project_id": "VCS4269",
@@ -1167,32 +1195,46 @@
       "to": "Maharashtra"
     },
     {
-      "project_id": "VCS4274",
-      "project_name": "Incentivizing Sustainable Maize Farming through Carbon Finance",
+      "project_id": "VCS4273",
+      "project_name": "Enhancing Rural Livelihoods and Mitigating Climate Change through Promotion of Nature Based Solutions",
       "field": "state",
-      "from": null,
-      "to": "Karnataka"
+      "from": "Andhra Pradesh",
+      "to": null
     },
     {
-      "project_id": "VCS4281",
-      "project_name": "OKINAWA EV PROJECT IN INDIA",
+      "project_id": "VCS4305",
+      "project_name": "SUSTAINABLE AGRICULTURAL PRACTICES IN POTATO CULTIVATION",
       "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
+      "from": "Madhya Pradesh",
+      "to": null
     },
     {
-      "project_id": "VCS4285",
-      "project_name": "Leveraging carbon finance for smallholder farmers in India",
+      "project_id": "VCS4327",
+      "project_name": "ADOPTION OF NATURE BASED SOLUTIONS TO MITIGATE CLIMATE CHANGE AND ENHANCE RURAL LIVELIHOODS",
       "field": "state",
-      "from": null,
-      "to": "Maharashtra"
+      "from": "Telangana",
+      "to": null
     },
     {
-      "project_id": "VCS4382",
-      "project_name": "MSW to Compost through BSF Rearing process",
+      "project_id": "VCS4328",
+      "project_name": "NATURE BASED SOLUTIONS FOR CLIMATE RESILIENCE AND ENHANCEMENT OF RURAL LIVELIHOODS",
       "field": "state",
-      "from": null,
-      "to": "Karnataka"
+      "from": "Odisha",
+      "to": null
+    },
+    {
+      "project_id": "VCS4373",
+      "project_name": "Everest Fleet EV Project",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS4436",
+      "project_name": "RESTORATION OF DEGRADED LAND TO ENHANCE TREE COVER AND IMPROVE LIVELIHOODS OF FARMERS IN INDIA",
+      "field": "state",
+      "from": "Delhi",
+      "to": null
     },
     {
       "project_id": "VCS4598",
@@ -1202,18 +1244,11 @@
       "to": "Registered"
     },
     {
-      "project_id": "VCS4665",
-      "project_name": "SMG - Cookstove Program 24",
+      "project_id": "VCS4613",
+      "project_name": "ENHANCING INCOME FOR SMALLHOLDER FARMERS THROUGH HORTICULTURE-BASED CULTIVATION IN THE WESTERN REGION OF INDIA",
       "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
-    },
-    {
-      "project_id": "VCS4666",
-      "project_name": "SMG - Cookstove Program 25",
-      "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
+      "from": "Delhi",
+      "to": null
     },
     {
       "project_id": "VCS4680",
@@ -1223,11 +1258,18 @@
       "to": null
     },
     {
-      "project_id": "VCS4775",
-      "project_name": "Grouped Solar Power Project by Indospace Development Management Pvt. Ltd.",
+      "project_id": "VCS4755",
+      "project_name": "Core Carbon Electric Vehicles Project",
       "field": "state",
-      "from": null,
-      "to": "Maharashtra"
+      "from": "Delhi",
+      "to": null
+    },
+    {
+      "project_id": "VCS4768",
+      "project_name": "REGENERATIVE AGRICULTURE IN THE GANGA-BASIN FOR FARMER INCOME AND CLIMATE IMPACT",
+      "field": "state",
+      "from": "Uttar Pradesh",
+      "to": null
     },
     {
       "project_id": "VCS4811",
@@ -1237,11 +1279,18 @@
       "to": "Verification approval requested"
     },
     {
-      "project_id": "VCS4859",
-      "project_name": "SMG Solar Water Pump - Program 01",
+      "project_id": "VCS4831",
+      "project_name": "Godhan Nyay Yojna",
       "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
+      "from": "Chhattisgarh",
+      "to": null
+    },
+    {
+      "project_id": "VCS4980",
+      "project_name": "IMPROVED COOK STOVE PROJECT IN THE TEA ESTATES OF AMALGAMATED PLANTATIONS PVT LTD., ASSAM AND NORTH BENGAL, INDIA",
+      "field": "state",
+      "from": "Assam",
+      "to": null
     },
     {
       "project_id": "VCS4984",
@@ -1249,6 +1298,20 @@
       "field": "issued",
       "from": 0.0,
       "to": 13308.0
+    },
+    {
+      "project_id": "VCS4989",
+      "project_name": "Afforestation Project in the Tea Estates of Amalgamated Plantations Pvt Ltd., Assam and North Bengal, India",
+      "field": "state",
+      "from": "Assam",
+      "to": null
+    },
+    {
+      "project_id": "VCS4996",
+      "project_name": "AVOIDANCE OF METHANE EMISSION THROUGH VERMICOMPOST GENERATION IN THE TEA ESTATES OF AMALGAMATED PLANTATIONS PVT LTD (APPL), ASSAM AND NORTH BENGAL, INDIA",
+      "field": "state",
+      "from": "Assam",
+      "to": null
     },
     {
       "project_id": "VCS5010",
@@ -1265,25 +1328,53 @@
       "to": "Andhra Pradesh"
     },
     {
-      "project_id": "VCS5240",
-      "project_name": "Reducing GHG emissions in irrigated crops through micro-irrigation in different agroecological regions of India",
+      "project_id": "VCS5134",
+      "project_name": "Greening Farmlands: Plantations for Sustainable Growth and Restoration in Central and Eastern India",
       "field": "state",
-      "from": null,
-      "to": "Maharashtra"
+      "from": "Madhya Pradesh",
+      "to": null
     },
     {
-      "project_id": "VCS5241",
-      "project_name": "Promotion of dryland horticulture for higher carbon credits and income generation",
+      "project_id": "VCS5147",
+      "project_name": "Sustainable Agroforestry Initiative by LTIM in India",
       "field": "state",
-      "from": null,
-      "to": "Karnataka"
+      "from": "Madhya Pradesh",
+      "to": null
     },
     {
-      "project_id": "VCS5244",
-      "project_name": "Participatory sustainable regenerative agriculture and agroforestry system for voluntary carbon market",
+      "project_id": "VCS5205",
+      "project_name": "Agroforestry for Enhancing the Smallholders' Livelihood in Karnataka And Andhra Pradesh, India",
       "field": "state",
-      "from": null,
-      "to": "Assam"
+      "from": "Karnataka",
+      "to": null
+    },
+    {
+      "project_id": "VCS5230",
+      "project_name": "Safe Water Supply in India",
+      "field": "state",
+      "from": "Tamil Nadu",
+      "to": null
+    },
+    {
+      "project_id": "VCS5236",
+      "project_name": "Carbon crediting in the rice-wheat system through crop residue management: a farmer participatory approach",
+      "field": "state",
+      "from": "Punjab",
+      "to": null
+    },
+    {
+      "project_id": "VCS5246",
+      "project_name": "Carbon Credit Farming through Sustainable Agriculture Approaches in the Upper Indo-Gangetic Plains",
+      "field": "state",
+      "from": "Uttarakhand",
+      "to": null
+    },
+    {
+      "project_id": "VCS5247",
+      "project_name": "Soil carbon sequestration and greenhouse gas reduction through sustainable agricultural practices for central India.",
+      "field": "state",
+      "from": "Madhya Pradesh",
+      "to": null
     },
     {
       "project_id": "VCS5300",
@@ -1291,20 +1382,6 @@
       "field": "status",
       "from": "Registration and verification approval requested",
       "to": "Registered"
-    },
-    {
-      "project_id": "VCS5300",
-      "project_name": "TVS MOTOR COMPANY ELECTRIC VEHICLE PROJECT IN INDIA",
-      "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
-    },
-    {
-      "project_id": "VCS5383",
-      "project_name": "Agroforestry plantations in Karnataka for greener tomorrow",
-      "field": "state",
-      "from": null,
-      "to": "Karnataka"
     },
     {
       "project_id": "VCS5482",
@@ -1314,32 +1391,11 @@
       "to": "Registered"
     },
     {
-      "project_id": "VCS5595",
-      "project_name": "Improved Agricultural Land Management Grouped Carbon Project In India",
-      "field": "state",
-      "from": null,
-      "to": "Maharashtra"
-    },
-    {
       "project_id": "VCS5612",
       "project_name": "Biospark CBG Project",
       "field": "status",
       "from": "Registration and verification approval requested",
       "to": "Registered"
-    },
-    {
-      "project_id": "VCS5616",
-      "project_name": "TI CLEAN MOBILITY EV PROJECT IN INDIA",
-      "field": "state",
-      "from": null,
-      "to": "Madhya Pradesh"
-    },
-    {
-      "project_id": "VCS5629",
-      "project_name": "Maharashtra Methane Mission (M3)",
-      "field": "state",
-      "from": null,
-      "to": "Maharashtra"
     },
     {
       "project_id": "VCS5805",
@@ -1349,6 +1405,27 @@
       "to": "West Bengal"
     },
     {
+      "project_id": "VCS5821",
+      "project_name": "TREES FOR FARMERS, AGROFORESTRY PROJECT IN INDIA",
+      "field": "state",
+      "from": "Uttar Pradesh",
+      "to": null
+    },
+    {
+      "project_id": "VCS5846",
+      "project_name": "Beetle Regen: Advancing Low-Emission Regenerative Agriculture through Improved land management in Aurangabad, Maharashtra",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS5888",
+      "project_name": "Developing Voluntary Carbon Market Projects for Tree Plantations in the State of Assam",
+      "field": "state",
+      "from": "Assam",
+      "to": null
+    },
+    {
       "project_id": "VCS5894",
       "project_name": "Grouped BioCNG Projects for Clean Energy Transition in India",
       "field": "status",
@@ -1356,11 +1433,39 @@
       "to": "Registered"
     },
     {
+      "project_id": "VCS5894",
+      "project_name": "Grouped BioCNG Projects for Clean Energy Transition in India",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
+    },
+    {
+      "project_id": "VCS5897",
+      "project_name": "HARIT BHARAT - TELANGANA",
+      "field": "state",
+      "from": "Telangana",
+      "to": null
+    },
+    {
       "project_id": "VCS5917",
       "project_name": "EverEnviro Waste to BioCNG Programme of Activities",
       "field": "status",
       "from": "Under validation (Public comment period closed)",
       "to": "Registration requested"
+    },
+    {
+      "project_id": "VCS5940",
+      "project_name": "TGRA Improved Rice Production in India",
+      "field": "state",
+      "from": "Telangana",
+      "to": null
+    },
+    {
+      "project_id": "VCS5971",
+      "project_name": "Freyr Carbon Credits",
+      "field": "state",
+      "from": "Maharashtra",
+      "to": null
     },
     {
       "project_id": "VCS6028",
@@ -1522,6 +1627,13 @@
       "field": "status",
       "from": "Pipeline listing requested (under validation)",
       "to": "Under validation (Public comment period open)"
+    },
+    {
+      "project_id": "VCS6166",
+      "project_name": "GreenGlobe Sustainable Rice Production Project in Madhya Pradesh, India",
+      "field": "state",
+      "from": "Madhya Pradesh",
+      "to": null
     },
     {
       "project_id": "VCS6167",
